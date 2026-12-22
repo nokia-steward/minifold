@@ -35,10 +35,16 @@
   * Improved `setup.cfg`.
   * Improved `Makefile`.
 
-## 0.10.2 (2025-05-27)
+## 0.10.3 (2025-05-27)
 
 * Fixed documentation build (readthedoc).
 
-## 0.10.3 (2026-10-22)
+## 0.10.4 (2026-10-22)
 
 * Updated DBLP connector to cope with Anubis firewall.
+* Modernized some dependencies
+
+
+## 0.10.5 (2026-12è22)
+
+* Migrated to new DBLP API.

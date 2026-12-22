@@ -35,7 +35,6 @@ DBLP_MAP_PID = {
 
 DBLP = DblpConnector(
     map_dblp_id=DBLP_MAP_PID,
-    wait_time=datetime.timedelta(seconds=10)
 )
 
 

@@ -90,7 +90,12 @@ from .query import Query, ACTION_READ
 
 
 # Default queried DBLP API.
-DBLP_API_URL = "https://dblp.dagstuhl.de"
+# https://blog.dblp.org/2026/12/16/introducing-our-new-dedicated-home-for-automated-api-access-to-dblp/
+# Old API
+# DBLP_API_URL = "https://dblp.dagstuhl.de"
+# New API
+DBLP_API_URL = "https://api.dblp.org/v1"
+
 
 # Maps DBLP ontology to our ontology.
 DBLP_ALIASES = {
@@ -131,7 +136,7 @@ class DblpConnector(Connector):
         map_dblp_id: dict = None,
         map_dblp_name: dict = None,
         dblp_api_url: str = DBLP_API_URL,
-        wait_time: datetime.timedelta = datetime.timedelta(seconds=10)
+        wait_time: datetime.timedelta = datetime.timedelta(seconds=1)
     ):
         """
         Constructor.
